@@ -49,7 +49,7 @@ export function ArrowButton({
 
   if (href) {
     return (
-      <Link href={href} className={cls} {...(rest as ComponentPropsWithoutRef<typeof Link>)}>
+      <Link {...(rest as Omit<ComponentPropsWithoutRef<typeof Link>, "href">)} href={href} className={cls}>
         {children}
         <Arrow />
       </Link>
